@@ -129054,10 +129054,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "la_liga:401882796:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Real Betis",
       "away": "Rayo Vallecano",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882796",
+      "graded_utc": "2026-11-28T14:03:43.362808+00:00"
     },
     {
       "probability": 0.9094784503037392,
@@ -132330,17 +132338,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 28,
-      "accuracy": 0.42857142857142855,
-      "log_loss": 1.0468170259614396,
-      "brier": 0.6358613788726967,
-      "ece": 0.0884501617362338,
+      "n": 29,
+      "accuracy": 0.41379310344827586,
+      "log_loss": 1.0453483958175454,
+      "brier": 0.635069095569501,
+      "ece": 0.0719674173059854,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 17,
-          "confidence": 0.37355838455687174,
-          "accuracy": 0.47058823529411764
+          "n": 18,
+          "confidence": 0.3744467757893216,
+          "accuracy": 0.4444444444444444
         },
         {
           "lower": 0.4,
@@ -132390,6 +132398,6 @@
       ]
     }
   },
-  "updated_utc": "2026-11-28T09:29:45.175453+00:00",
+  "updated_utc": "2026-11-28T14:03:43.362808+00:00",
   "grading_errors": []
 }
