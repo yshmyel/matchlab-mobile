@@ -128994,10 +128994,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "serie_a:401874977:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Internazionale",
       "away": "Genoa",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 3,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874977",
+      "graded_utc": "2026-11-28T21:40:01.235212+00:00"
     },
     {
       "probabilities": {
@@ -129032,10 +129040,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884726:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "VfB Stuttgart",
       "away": "Eintracht Frankfurt",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884726",
+      "graded_utc": "2026-11-28T21:40:01.235212+00:00"
     },
     {
       "probabilities": {
@@ -132354,17 +132370,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 31,
-      "accuracy": 0.3870967741935484,
-      "log_loss": 1.0481866549512184,
-      "brier": 0.6379527443186687,
-      "ece": 0.09506894235095481,
+      "n": 33,
+      "accuracy": 0.3939393939393939,
+      "log_loss": 1.0444624818262407,
+      "brier": 0.6354756363063158,
+      "ece": 0.0962611392665235,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 18,
-          "confidence": 0.3744467757893216,
-          "accuracy": 0.4444444444444444
+          "n": 20,
+          "confidence": 0.37552807906460567,
+          "accuracy": 0.45
         },
         {
           "lower": 0.4,
@@ -132414,6 +132430,6 @@
       ]
     }
   },
-  "updated_utc": "2026-11-28T17:50:14.470802+00:00",
+  "updated_utc": "2026-11-28T21:40:01.235212+00:00",
   "grading_errors": []
 }
