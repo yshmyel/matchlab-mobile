@@ -132840,10 +132840,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874994:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Como",
       "away": "Juventus",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874994",
+      "graded_utc": "2026-11-29T20:58:32.977442+00:00"
     },
     {
       "probabilities": {
@@ -140164,17 +140172,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 37,
-      "accuracy": 0.43243243243243246,
-      "log_loss": 1.045426486046673,
-      "brier": 0.63479372086443,
-      "ece": 0.11398510725069094,
+      "n": 38,
+      "accuracy": 0.42105263157894735,
+      "log_loss": 1.046373983268832,
+      "brier": 0.6355714064357284,
+      "ece": 0.10050650291128212,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 22,
-          "confidence": 0.3772383413192033,
-          "accuracy": 0.5
+          "n": 23,
+          "confidence": 0.37814979855083986,
+          "accuracy": 0.4782608695652174
         },
         {
           "lower": 0.4,
@@ -140224,6 +140232,6 @@
       ]
     }
   },
-  "updated_utc": "2026-11-29T20:23:19.886240+00:00",
+  "updated_utc": "2026-11-29T20:58:32.977442+00:00",
   "grading_errors": []
 }
