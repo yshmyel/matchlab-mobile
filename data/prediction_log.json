@@ -132748,10 +132748,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401879229:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Everton",
       "away": "Liverpool",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879229",
+      "graded_utc": "2026-11-29T20:23:19.886240+00:00"
     },
     {
       "probabilities": {
@@ -132786,10 +132794,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874992:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Sassuolo",
       "away": "Napoli",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874992",
+      "graded_utc": "2026-11-29T20:23:19.886240+00:00"
     },
     {
       "probabilities": {
@@ -132862,10 +132878,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884724:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "SC Freiburg",
       "away": "RB Leipzig",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 2,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884724",
+      "graded_utc": "2026-11-29T20:23:19.886240+00:00"
     },
     {
       "probabilities": {
@@ -132900,10 +132924,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884725:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "TSG Hoffenheim",
       "away": "FC Augsburg",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 4
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884725",
+      "graded_utc": "2026-11-29T20:23:19.886240+00:00"
     },
     {
       "probability": 0.3421143332211173,
@@ -140132,23 +140164,23 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 33,
-      "accuracy": 0.3939393939393939,
-      "log_loss": 1.0444624818262407,
-      "brier": 0.6354756363063158,
-      "ece": 0.0962611392665235,
+      "n": 37,
+      "accuracy": 0.43243243243243246,
+      "log_loss": 1.045426486046673,
+      "brier": 0.63479372086443,
+      "ece": 0.11398510725069094,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 20,
-          "confidence": 0.37552807906460567,
-          "accuracy": 0.45
+          "n": 22,
+          "confidence": 0.3772383413192033,
+          "accuracy": 0.5
         },
         {
           "lower": 0.4,
-          "n": 13,
-          "confidence": 0.4374753213144145,
-          "accuracy": 0.3076923076923077
+          "n": 15,
+          "confidence": 0.43444616515320245,
+          "accuracy": 0.3333333333333333
         }
       ]
     },
@@ -140192,6 +140224,6 @@
       ]
     }
   },
-  "updated_utc": "2026-11-29T11:47:02.500733+00:00",
+  "updated_utc": "2026-11-29T20:23:19.886240+00:00",
   "grading_errors": []
 }
