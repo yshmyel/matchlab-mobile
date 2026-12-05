@@ -164520,10 +164520,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884718:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Bayern Munich",
       "away": "SC Paderborn 07",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884718",
+      "graded_utc": "2026-12-05T01:42:00.164370+00:00"
     },
     {
       "probability": 0.9782393918456737,
@@ -165904,11 +165912,11 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 45,
-      "accuracy": 0.37777777777777777,
-      "log_loss": 1.0675031153822139,
-      "brier": 0.6487832012207373,
-      "ece": 0.09201066171800977,
+      "n": 46,
+      "accuracy": 0.391304347826087,
+      "log_loss": 1.062237619149829,
+      "brier": 0.6453123676014042,
+      "ece": 0.07779538203424159,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -165918,9 +165926,9 @@
         },
         {
           "lower": 0.4,
-          "n": 20,
-          "confidence": 0.4291053403347596,
-          "accuracy": 0.3
+          "n": 21,
+          "confidence": 0.42953402871237456,
+          "accuracy": 0.3333333333333333
         }
       ]
     },
@@ -165964,6 +165972,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-04T18:55:21.891600+00:00",
+  "updated_utc": "2026-12-05T01:42:00.164370+00:00",
   "grading_errors": []
 }
