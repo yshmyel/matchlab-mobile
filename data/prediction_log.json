@@ -166102,10 +166102,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401879213:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Chelsea",
       "away": "Liverpool",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879213",
+      "graded_utc": "2026-12-05T18:54:34.201673+00:00"
     },
     {
       "probabilities": {
@@ -166140,10 +166148,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "epl:401879215:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Aston Villa",
       "away": "Crystal Palace",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 3
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879215",
+      "graded_utc": "2026-12-05T18:54:34.201673+00:00"
     },
     {
       "probabilities": {
@@ -166178,10 +166194,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884715:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "SC Freiburg",
       "away": "TSG Hoffenheim",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884715",
+      "graded_utc": "2026-12-05T18:54:34.201673+00:00"
     },
     {
       "probabilities": {
@@ -166216,10 +166240,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874975:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Monza",
       "away": "Como",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874975",
+      "graded_utc": "2026-12-05T18:54:34.201673+00:00"
     },
     {
       "probabilities": {
@@ -166254,10 +166286,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "serie_a:401875023:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Frosinone",
       "away": "Internazionale",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 4,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875023",
+      "graded_utc": "2026-12-05T18:54:34.201673+00:00"
     },
     {
       "probabilities": {
@@ -167504,23 +167544,23 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 46,
-      "accuracy": 0.391304347826087,
-      "log_loss": 1.062237619149829,
-      "brier": 0.6453123676014042,
-      "ece": 0.07779538203424159,
+      "n": 51,
+      "accuracy": 0.37254901960784315,
+      "log_loss": 1.0714274427428447,
+      "brier": 0.6513447305002277,
+      "ece": 0.08464678571700013,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 25,
-          "confidence": 0.3776650811753901,
-          "accuracy": 0.44
+          "n": 28,
+          "confidence": 0.3784479865958971,
+          "accuracy": 0.42857142857142855
         },
         {
           "lower": 0.4,
-          "n": 21,
-          "confidence": 0.42953402871237456,
-          "accuracy": 0.3333333333333333
+          "n": 23,
+          "confidence": 0.4310230302718316,
+          "accuracy": 0.30434782608695654
         }
       ]
     },
@@ -167564,6 +167604,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-05T10:30:12.813698+00:00",
+  "updated_utc": "2026-12-05T18:54:34.201673+00:00",
   "grading_errors": []
 }
