@@ -164573,8 +164573,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 9,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.17725503036342632,
@@ -164616,8 +164621,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.8219652392092373,
@@ -164659,8 +164669,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 6,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5,
@@ -164702,8 +164717,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 23,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.17725503036342632,
@@ -164745,8 +164765,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5,
@@ -164788,8 +164813,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.9782393918456737,
@@ -164831,8 +164861,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.7731241279204543,
@@ -164874,8 +164909,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 15,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.7731241279204543,
@@ -164917,8 +164957,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -164960,8 +165005,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.8636363636363636,
@@ -165003,8 +165053,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5,
@@ -165046,8 +165101,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 28,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.9094784503037392,
@@ -165089,8 +165149,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 7,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.09090909090909091,
@@ -165132,8 +165197,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.43901764326592185,
@@ -165175,8 +165245,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 9,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.530349570343484,
@@ -165218,8 +165293,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 24,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -165261,8 +165341,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 7,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.30632483222426216,
@@ -165304,8 +165389,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.7739150198273039,
@@ -165347,8 +165437,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 8,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5922023267046399,
@@ -165390,8 +165485,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 38,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -165433,8 +165533,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 8,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.37564059082155704,
@@ -165476,8 +165581,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.05324021520202245,
@@ -165519,8 +165629,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.3421143332211173,
@@ -165562,8 +165677,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 18,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.9545454545454546,
@@ -165605,8 +165725,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 6,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.38706743928839676,
@@ -165648,8 +165773,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 3,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.4077976732953601,
@@ -165691,8 +165821,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.9094784503037392,
@@ -165734,8 +165869,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 40,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.43901764326592185,
@@ -165777,8 +165917,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 9,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.43901764326592185,
@@ -165820,8 +165965,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 3,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.8636363636363636,
@@ -165863,8 +166013,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
     },
     {
       "probability": 0.4077976732953601,
@@ -165906,6 +166061,1443 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 14,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "graded_utc": "2026-12-05T10:30:12.813698+00:00"
+    },
+    {
+      "probabilities": {
+        "home": 0.37007267286897466,
+        "draw": 0.3987617314558401,
+        "away": 0.23116559567518527
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.29661880418474657,
+        "1-1": 0.10461411142544393
+      },
+      "expected_1h_goals": {
+        "home": 0.7363172942981213,
+        "away": 0.47899015785042276
+      },
+      "team_samples": {
+        "home": 13,
+        "away": 13
+      },
+      "training_n": 130,
+      "training_through": "2026-12-03",
+      "id": "401879213",
+      "league": "epl",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T12:30Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "draw",
+      "key": "epl:401879213:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probabilities": {
+        "home": 0.42347943122243337,
+        "draw": 0.3743624776701772,
+        "away": 0.20215809110738941
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.26291201863057206,
+        "1-1": 0.10530480607717792
+      },
+      "expected_1h_goals": {
+        "home": 0.8816233515009813,
+        "away": 0.4543124811927869
+      },
+      "team_samples": {
+        "home": 13,
+        "away": 13
+      },
+      "training_n": 130,
+      "training_through": "2026-12-03",
+      "id": "401879215",
+      "league": "epl",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T15:00Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "home",
+      "key": "epl:401879215:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probabilities": {
+        "home": 0.46983566206982785,
+        "draw": 0.3541189472618104,
+        "away": 0.17604539066836178
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.23120015810207753,
+        "1-1": 0.10930151110573737
+      },
+      "expected_1h_goals": {
+        "home": 0.9840532928840071,
+        "away": 0.48041816546762595
+      },
+      "team_samples": {
+        "home": 11,
+        "away": 11
+      },
+      "training_n": 100,
+      "training_through": "2026-12-04",
+      "id": "401884715",
+      "league": "bundesliga",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T14:30Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "home",
+      "key": "bundesliga:401884715:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probabilities": {
+        "home": 0.3052178168505062,
+        "draw": 0.3741247893248432,
+        "away": 0.32065739382465064
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.22074015217431645,
+        "1-1": 0.1259303345978329
+      },
+      "expected_1h_goals": {
+        "home": 0.7446845436862758,
+        "away": 0.7660845075687549
+      },
+      "team_samples": {
+        "home": 13,
+        "away": 13
+      },
+      "training_n": 130,
+      "training_through": "2026-11-30",
+      "id": "401874975",
+      "league": "serie_a",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T14:00Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "draw",
+      "key": "serie_a:401874975:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "Monza",
+      "away": "Como",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probabilities": {
+        "home": 0.3820300745196832,
+        "draw": 0.3379568603866914,
+        "away": 0.2800130650936255
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.18016724819279564,
+        "1-1": 0.13132829312652072
+      },
+      "expected_1h_goals": {
+        "home": 0.9305079171719745,
+        "away": 0.7833617856921241
+      },
+      "team_samples": {
+        "home": 13,
+        "away": 13
+      },
+      "training_n": 130,
+      "training_through": "2026-11-30",
+      "id": "401875023",
+      "league": "serie_a",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T17:00Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "home",
+      "key": "serie_a:401875023:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "Frosinone",
+      "away": "Internazionale",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probabilities": {
+        "home": 0.43135231316434525,
+        "draw": 0.39814462257097605,
+        "away": 0.1705030642646787
+      },
+      "raw_score_probabilities": {
+        "0-0": 0.27033832842443023,
+        "1-1": 0.10713131804303665
+      },
+      "expected_1h_goals": {
+        "home": 0.831474768989788,
+        "away": 0.47660626719011734
+      },
+      "team_samples": {
+        "home": 13,
+        "away": 13
+      },
+      "training_n": 130,
+      "training_through": "2026-11-30",
+      "id": "401874788",
+      "league": "serie_a",
+      "market": "1h",
+      "status": "PREDICTION / PROVISIONAL",
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "kickoff": "2026-12-05T19:45Z",
+      "model_version": "ht-poisson-shrink-v1",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "risk": "HIGH",
+      "selection": "home",
+      "key": "serie_a:401874788:1h:ht-poisson-shrink-v1",
+      "grade": "Pending",
+      "home": "Napoli",
+      "away": "Lecce",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.6933547620668095,
+      "hits": 16,
+      "sample": 20,
+      "empirical_hit_rate": 0.8,
+      "wilson95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "avg_minutes_last5": 31.0,
+      "avg_minutes_sample": 29.7,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ausar Thompson",
+      "player_id": "4684742",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 5,
+      "opponent_hits": 5,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4684742:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.021760608154326302,
+      "hits": 0,
+      "sample": 20,
+      "empirical_hit_rate": 0.0,
+      "wilson95": [
+        0,
+        0.16113012549493322
+      ],
+      "avg_minutes_last5": 31.0,
+      "avg_minutes_sample": 29.7,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ausar Thompson",
+      "player_id": "4684742",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 5,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4684742:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.6933547620668095,
+      "hits": 16,
+      "sample": 20,
+      "empirical_hit_rate": 0.8,
+      "wilson95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "avg_minutes_last5": 31.0,
+      "avg_minutes_sample": 29.7,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ausar Thompson",
+      "player_id": "4684742",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 5,
+      "opponent_hits": 1,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4684742:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.021760608154326302,
+      "hits": 0,
+      "sample": 20,
+      "empirical_hit_rate": 0.0,
+      "wilson95": [
+        0,
+        0.16113012549493322
+      ],
+      "avg_minutes_last5": 31.0,
+      "avg_minutes_sample": 29.7,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ausar Thompson",
+      "player_id": "4684742",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 5,
+      "opponent_hits": 1,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4684742/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4684742:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.7727272727272727,
+      "hits": 16,
+      "sample": 20,
+      "empirical_hit_rate": 0.8,
+      "wilson95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "avg_minutes_last5": 35.4,
+      "avg_minutes_sample": 34.6,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Jayson Tatum",
+      "player_id": "4065648",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 1,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 8,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4065648:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.469650429656516,
+      "hits": 9,
+      "sample": 20,
+      "empirical_hit_rate": 0.45,
+      "wilson95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "avg_minutes_last5": 35.4,
+      "avg_minutes_sample": 34.6,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Jayson Tatum",
+      "player_id": "4065648",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 1,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 8,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4065648:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.9467597847979775,
+      "hits": 19,
+      "sample": 20,
+      "empirical_hit_rate": 0.95,
+      "wilson95": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "avg_minutes_last5": 35.4,
+      "avg_minutes_sample": 34.6,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Jayson Tatum",
+      "player_id": "4065648",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 1,
+      "opponent_hits": 1,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 8,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4065648:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.8676222385041489,
+      "hits": 17,
+      "sample": 20,
+      "empirical_hit_rate": 0.85,
+      "wilson95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "avg_minutes_last5": 35.4,
+      "avg_minutes_sample": 34.6,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Jayson Tatum",
+      "player_id": "4065648",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 1,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 8,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065648/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4065648:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.7216528368709755,
+      "hits": 14,
+      "sample": 20,
+      "empirical_hit_rate": 0.7,
+      "wilson95": [
+        0.4810232237710206,
+        0.854524726031006
+      ],
+      "avg_minutes_last5": 24.8,
+      "avg_minutes_sample": 23.7,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Neemias Queta",
+      "player_id": "4397424",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 3,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4397424:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.021760608154326302,
+      "hits": 0,
+      "sample": 20,
+      "empirical_hit_rate": 0.0,
+      "wilson95": [
+        0,
+        0.16113012549493322
+      ],
+      "avg_minutes_last5": 24.8,
+      "avg_minutes_sample": 23.7,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Neemias Queta",
+      "player_id": "4397424",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4397424:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.17679870840320686,
+      "hits": 2,
+      "sample": 20,
+      "empirical_hit_rate": 0.1,
+      "wilson95": [
+        0.027865893984153206,
+        0.30103820641179335
+      ],
+      "avg_minutes_last5": 24.8,
+      "avg_minutes_sample": 23.7,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Neemias Queta",
+      "player_id": "4397424",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4397424:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.05324021520202245,
+      "hits": 1,
+      "sample": 20,
+      "empirical_hit_rate": 0.05,
+      "wilson95": [
+        0.008881219432873136,
+        0.23613589351256675
+      ],
+      "avg_minutes_last5": 24.8,
+      "avg_minutes_sample": 23.7,
+      "training_through": "2026-12-03T00:30:00+00:00",
+      "player": "Neemias Queta",
+      "player_id": "4397424",
+      "game_id": "401909452",
+      "game_date": "2026-12-06T00:30Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4397424/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909452:4397424:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.7216528368709755,
+      "hits": 14,
+      "sample": 20,
+      "empirical_hit_rate": 0.7,
+      "wilson95": [
+        0.4810232237710206,
+        0.854524726031006
+      ],
+      "avg_minutes_last5": 31.2,
+      "avg_minutes_sample": 32.25,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Deni Avdija",
+      "player_id": "4683021",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 2,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 18,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4683021:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.36363636363636365,
+      "hits": 7,
+      "sample": 20,
+      "empirical_hit_rate": 0.35,
+      "wilson95": [
+        0.18118954786794464,
+        0.5671494897805354
+      ],
+      "avg_minutes_last5": 31.2,
+      "avg_minutes_sample": 32.25,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Deni Avdija",
+      "player_id": "4683021",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 18,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4683021:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.8676222385041489,
+      "hits": 17,
+      "sample": 20,
+      "empirical_hit_rate": 0.85,
+      "wilson95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "avg_minutes_last5": 31.2,
+      "avg_minutes_sample": 32.25,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Deni Avdija",
+      "player_id": "4683021",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 2,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 18,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4683021:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.7315926860816612,
+      "hits": 17,
+      "sample": 20,
+      "empirical_hit_rate": 0.85,
+      "wilson95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "avg_minutes_last5": 31.2,
+      "avg_minutes_sample": 32.25,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Deni Avdija",
+      "player_id": "4683021",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 1,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 18,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4683021/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4683021:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.8720068922233213,
+      "hits": 19,
+      "sample": 20,
+      "empirical_hit_rate": 0.95,
+      "wilson95": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "avg_minutes_last5": 30.8,
+      "avg_minutes_sample": 27.9,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Donovan Clingan",
+      "player_id": "5105565",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 4,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:5105565:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.17679870840320686,
+      "hits": 2,
+      "sample": 20,
+      "empirical_hit_rate": 0.1,
+      "wilson95": [
+        0.027865893984153206,
+        0.30103820641179335
+      ],
+      "avg_minutes_last5": 30.8,
+      "avg_minutes_sample": 27.9,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Donovan Clingan",
+      "player_id": "5105565",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:5105565:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.13237776149585118,
+      "hits": 3,
+      "sample": 20,
+      "empirical_hit_rate": 0.15,
+      "wilson95": [
+        0.05236779195949584,
+        0.36042329588695743
+      ],
+      "avg_minutes_last5": 30.8,
+      "avg_minutes_sample": 27.9,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Donovan Clingan",
+      "player_id": "5105565",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:5105565:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.0905215496962608,
+      "hits": 2,
+      "sample": 20,
+      "empirical_hit_rate": 0.1,
+      "wilson95": [
+        0.027865893984153206,
+        0.30103820641179335
+      ],
+      "avg_minutes_last5": 30.8,
+      "avg_minutes_sample": 27.9,
+      "training_through": "2026-12-04T03:00:00+00:00",
+      "player": "Donovan Clingan",
+      "player_id": "5105565",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 1,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 20,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/5105565/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:5105565:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.0905215496962608,
+      "hits": 2,
+      "sample": 20,
+      "empirical_hit_rate": 0.1,
+      "wilson95": [
+        0.027865893984153206,
+        0.30103820641179335
+      ],
+      "avg_minutes_last5": 26.8,
+      "avg_minutes_sample": 28.8,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ty Jerome",
+      "player_id": "4065733",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 7,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4065733:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.4077976732953601,
+      "hits": 7,
+      "sample": 20,
+      "empirical_hit_rate": 0.35,
+      "wilson95": [
+        0.18118954786794464,
+        0.5671494897805354
+      ],
+      "avg_minutes_last5": 26.8,
+      "avg_minutes_sample": 28.8,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ty Jerome",
+      "player_id": "4065733",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 7,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4065733:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.6578856667788827,
+      "hits": 15,
+      "sample": 20,
+      "empirical_hit_rate": 0.75,
+      "wilson95": [
+        0.5312949900419365,
+        0.888139947210597
+      ],
+      "avg_minutes_last5": 26.8,
+      "avg_minutes_sample": 28.8,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ty Jerome",
+      "player_id": "4065733",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 7,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4065733:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.469650429656516,
+      "hits": 9,
+      "sample": 20,
+      "empirical_hit_rate": 0.45,
+      "wilson95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "avg_minutes_last5": 26.8,
+      "avg_minutes_sample": 28.8,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Ty Jerome",
+      "player_id": "4065733",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 2,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 7,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4065733/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4065733:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.22687587207954574,
+      "hits": 5,
+      "sample": 20,
+      "empirical_hit_rate": 0.25,
+      "wilson95": [
+        0.11186005278940309,
+        0.4687050099580636
+      ],
+      "avg_minutes_last5": 26.6,
+      "avg_minutes_sample": 24.75,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Cam Spencer",
+      "player_id": "4433083",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "rebounds",
+      "threshold": 6,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 2,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4433083:rebounds:6:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.3421143332211173,
+      "hits": 5,
+      "sample": 20,
+      "empirical_hit_rate": 0.25,
+      "wilson95": [
+        0.11186005278940309,
+        0.4687050099580636
+      ],
+      "avg_minutes_last5": 26.6,
+      "avg_minutes_sample": 24.75,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Cam Spencer",
+      "player_id": "4433083",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "threes",
+      "threshold": 3,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4433083:threes:3:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.8636363636363636,
+      "hits": 18,
+      "sample": 20,
+      "empirical_hit_rate": 0.9,
+      "wilson95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "avg_minutes_last5": 26.6,
+      "avg_minutes_sample": 24.75,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Cam Spencer",
+      "player_id": "4433083",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "assists",
+      "threshold": 4,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 4,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4433083:assists:4:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
+      "grade": "Pending",
+      "placement": "UNPLACED RESEARCH"
+    },
+    {
+      "probability": 0.13237776149585118,
+      "hits": 3,
+      "sample": 20,
+      "empirical_hit_rate": 0.15,
+      "wilson95": [
+        0.05236779195949584,
+        0.36042329588695743
+      ],
+      "avg_minutes_last5": 26.6,
+      "avg_minutes_sample": 24.75,
+      "training_through": "2026-12-03T00:00:00+00:00",
+      "player": "Cam Spencer",
+      "player_id": "4433083",
+      "game_id": "401909453",
+      "game_date": "2026-12-06T03:00Z",
+      "stat": "points",
+      "threshold": 20,
+      "injury": {
+        "status": "Not listed in fetched report; availability unconfirmed",
+        "updated": null
+      },
+      "opponent_sample": 4,
+      "opponent_hits": 0,
+      "status": "RESEARCH / PROVISIONAL",
+      "model_version": "nba-beta-binomial-v1",
+      "backtest_n": 19,
+      "source_urls": [
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2026",
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/4433083/gamelog?season=2027"
+      ],
+      "generated_utc": "2026-12-05T10:30:12.813698+00:00",
+      "odds": null,
+      "edge": null,
+      "value_status": "RESEARCH ONLY",
+      "caveat": "Conditional on playing. Minutes, injury and opponent context shown, not causally adjusted. Thresholds are research queries, not bookmaker lines.",
+      "key": "nba:401909453:4433083:points:20:nba-beta-binomial-v1",
+      "league": "nba",
+      "market": "nplus",
+      "selection": "hit",
       "grade": "Pending",
       "placement": "UNPLACED RESEARCH"
     }
@@ -165933,45 +167525,45 @@
       ]
     },
     "nba": {
-      "n": 3156,
-      "accuracy": 0.7595057034220533,
-      "log_loss": 0.4989009971857952,
-      "brier": 0.3278615750687121,
-      "ece": 0.022001861889999773,
+      "n": 3188,
+      "accuracy": 0.7587829360100377,
+      "log_loss": 0.4991888417460154,
+      "brier": 0.32824680503733206,
+      "ece": 0.02117927123221327,
       "calibration_bins": [
         {
           "lower": 0.5,
-          "n": 768,
-          "confidence": 0.5502774693191206,
-          "accuracy": 0.5690104166666666
+          "n": 780,
+          "confidence": 0.5502884163733494,
+          "accuracy": 0.5692307692307692
         },
         {
           "lower": 0.6,
-          "n": 581,
-          "confidence": 0.6527567599975487,
-          "accuracy": 0.6833046471600689
+          "n": 585,
+          "confidence": 0.6527188553214025,
+          "accuracy": 0.6820512820512821
         },
         {
           "lower": 0.7,
-          "n": 465,
-          "confidence": 0.7500986613722732,
-          "accuracy": 0.789247311827957
+          "n": 468,
+          "confidence": 0.7502479504567847,
+          "accuracy": 0.7863247863247863
         },
         {
           "lower": 0.8,
-          "n": 524,
-          "confidence": 0.8439215969489743,
-          "accuracy": 0.8435114503816794
+          "n": 530,
+          "confidence": 0.8438332263136356,
+          "accuracy": 0.8433962264150944
         },
         {
           "lower": 0.9,
-          "n": 818,
-          "confidence": 0.944845490045653,
-          "accuracy": 0.921760391198044
+          "n": 825,
+          "confidence": 0.9448114456849421,
+          "accuracy": 0.9224242424242424
         }
       ]
     }
   },
-  "updated_utc": "2026-12-05T01:42:00.164370+00:00",
+  "updated_utc": "2026-12-05T10:30:12.813698+00:00",
   "grading_errors": []
 }
