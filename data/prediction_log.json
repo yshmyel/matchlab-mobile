@@ -182270,10 +182270,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401879206:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Fulham",
       "away": "Brentford",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 2
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879206",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182308,10 +182316,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874820:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Cagliari",
       "away": "Venezia",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874820",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182346,10 +182362,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "serie_a:401874982:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Lecce",
       "away": "Sassuolo",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874982",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182384,10 +182408,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874821:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Como",
       "away": "Bologna",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874821",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182422,10 +182454,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "bundesliga:401884709:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 4,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884709",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182460,10 +182500,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884708:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884708",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182498,10 +182546,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884705:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884705",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probabilities": {
@@ -182536,10 +182592,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "ligue_1:401876370:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Paris Saint-Germain",
       "away": "Paris FC",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 2,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876370",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.2727272727272727,
@@ -182581,8 +182645,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 3,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.37564059082155704,
@@ -182624,8 +182693,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.8636363636363636,
@@ -182667,8 +182741,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 8,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -182710,8 +182789,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 25,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -182753,8 +182837,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 1,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -182796,8 +182885,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 3,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.530349570343484,
@@ -182839,8 +182933,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.6129325607116034,
@@ -182882,8 +182981,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 17,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -182925,8 +183029,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 9,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.22608498017269596,
@@ -182968,8 +183077,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 1,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.09090909090909091,
@@ -183011,8 +183125,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.13636363636363635,
@@ -183054,8 +183173,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 13,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "graded_utc": "2026-12-13T00:39:44.822226+00:00"
     },
     {
       "probability": 0.9094784503037392,
@@ -188220,66 +188344,66 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 54,
-      "accuracy": 0.37037037037037035,
-      "log_loss": 1.0804025554108694,
-      "brier": 0.6566138647308596,
-      "ece": 0.1083659173541174,
+      "n": 62,
+      "accuracy": 0.3548387096774194,
+      "log_loss": 1.0844839678182618,
+      "brier": 0.6599282858989618,
+      "ece": 0.07929970693972879,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 29,
-          "confidence": 0.3779493943649348,
-          "accuracy": 0.4482758620689655
+          "n": 32,
+          "confidence": 0.3787956530125628,
+          "accuracy": 0.40625
         },
         {
           "lower": 0.4,
-          "n": 25,
-          "confidence": 0.43249167894821794,
-          "accuracy": 0.28
+          "n": 30,
+          "confidence": 0.4346014242221731,
+          "accuracy": 0.3
         }
       ]
     },
     "nba": {
-      "n": 3508,
-      "accuracy": 0.7625427594070695,
-      "log_loss": 0.49378479761002936,
-      "brier": 0.32414490859818273,
-      "ece": 0.02240745739003914,
+      "n": 3520,
+      "accuracy": 0.7625,
+      "log_loss": 0.493977499174304,
+      "brier": 0.32431818042319227,
+      "ece": 0.022372856314447583,
       "calibration_bins": [
         {
           "lower": 0.5,
-          "n": 859,
-          "confidence": 0.5496820815249404,
-          "accuracy": 0.570430733410943
+          "n": 862,
+          "confidence": 0.5496858727537534,
+          "accuracy": 0.5719257540603249
         },
         {
           "lower": 0.6,
-          "n": 631,
-          "confidence": 0.6529857864718882,
-          "accuracy": 0.6846275752773375
+          "n": 633,
+          "confidence": 0.6528772878888649,
+          "accuracy": 0.6824644549763034
         },
         {
           "lower": 0.7,
-          "n": 513,
-          "confidence": 0.7499780985379835,
-          "accuracy": 0.7894736842105263
+          "n": 515,
+          "confidence": 0.7499804898972535,
+          "accuracy": 0.7902912621359224
         },
         {
           "lower": 0.8,
-          "n": 589,
-          "confidence": 0.8440949291005019,
-          "accuracy": 0.8488964346349746
+          "n": 593,
+          "confidence": 0.8440861997401126,
+          "accuracy": 0.8482293423271501
         },
         {
           "lower": 0.9,
-          "n": 916,
-          "confidence": 0.9451167877817944,
-          "accuracy": 0.925764192139738
+          "n": 917,
+          "confidence": 0.9450775011092852,
+          "accuracy": 0.925845147219193
         }
       ]
     }
   },
-  "updated_utc": "2026-12-12T09:22:54.150564+00:00",
+  "updated_utc": "2026-12-13T00:39:44.822226+00:00",
   "grading_errors": []
 }
