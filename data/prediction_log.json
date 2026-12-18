@@ -216472,10 +216472,18 @@
       "risk": "HIGH",
       "selection": "away",
       "key": "serie_a:401874996:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Lecce",
       "away": "Internazionale",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 3
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874996",
+      "graded_utc": "2026-12-18T23:33:06.428150+00:00"
     },
     {
       "probability": 0.37564059082155704,
@@ -225080,17 +225088,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 67,
-      "accuracy": 0.3582089552238806,
-      "log_loss": 1.084642980152164,
-      "brier": 0.6594961810142598,
-      "ece": 0.06465646737491455,
+      "n": 68,
+      "accuracy": 0.36764705882352944,
+      "log_loss": 1.083299342487249,
+      "brier": 0.6585507592105692,
+      "ece": 0.07296502610983324,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 33,
-          "confidence": 0.37784305468861373,
-          "accuracy": 0.3939393939393939
+          "n": 34,
+          "confidence": 0.3776230100992608,
+          "accuracy": 0.4117647058823529
         },
         {
           "lower": 0.4,
@@ -225140,6 +225148,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-18T19:39:26.406633+00:00",
+  "updated_utc": "2026-12-18T23:33:06.428150+00:00",
   "grading_errors": []
 }
