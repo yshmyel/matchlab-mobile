@@ -216426,10 +216426,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401875016:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Frosinone",
       "away": "Lazio",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 2
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875016",
+      "graded_utc": "2026-12-18T19:39:26.406633+00:00"
     },
     {
       "probabilities": {
@@ -225072,17 +225080,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 66,
-      "accuracy": 0.36363636363636365,
-      "log_loss": 1.083664879871329,
-      "brier": 0.6588821173269417,
-      "ece": 0.07089913973396242,
+      "n": 67,
+      "accuracy": 0.3582089552238806,
+      "log_loss": 1.084642980152164,
+      "brier": 0.6594961810142598,
+      "ece": 0.06465646737491455,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 32,
-          "confidence": 0.3787956530125628,
-          "accuracy": 0.40625
+          "n": 33,
+          "confidence": 0.37784305468861373,
+          "accuracy": 0.3939393939393939
         },
         {
           "lower": 0.4,
@@ -225132,6 +225140,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-18T14:54:32.143499+00:00",
+  "updated_utc": "2026-12-18T19:39:26.406633+00:00",
   "grading_errors": []
 }
