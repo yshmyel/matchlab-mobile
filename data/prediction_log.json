@@ -226090,10 +226090,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "la_liga:401882762:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Barcelona",
       "away": "Real Sociedad",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 2,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882762",
+      "graded_utc": "2026-12-19T21:59:24.118340+00:00"
     },
     {
       "probabilities": {
@@ -228770,17 +228778,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 70,
-      "accuracy": 0.37142857142857144,
-      "log_loss": 1.080337945978479,
-      "brier": 0.6567836848242411,
-      "ece": 0.06895684259951405,
+      "n": 71,
+      "accuracy": 0.38028169014084506,
+      "log_loss": 1.0790175700854137,
+      "brier": 0.6558898957323724,
+      "ece": 0.07681878197865148,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 34,
-          "confidence": 0.3776230100992608,
-          "accuracy": 0.4117647058823529
+          "n": 35,
+          "confidence": 0.37748650871018846,
+          "accuracy": 0.42857142857142855
         },
         {
           "lower": 0.4,
@@ -228830,6 +228838,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-19T18:44:34.280040+00:00",
+  "updated_utc": "2026-12-19T21:59:24.118340+00:00",
   "grading_errors": []
 }
