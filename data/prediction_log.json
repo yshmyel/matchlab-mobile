@@ -226128,10 +226128,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "bundesliga:401884699:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884699",
+      "graded_utc": "2026-12-19T18:44:34.280040+00:00"
     },
     {
       "probabilities": {
@@ -226166,10 +226174,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "serie_a:401875044:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "AC Milan",
       "away": "Como",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875044",
+      "graded_utc": "2026-12-19T18:44:34.280040+00:00"
     },
     {
       "probability": 0.3421143332211173,
@@ -228754,11 +228770,11 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 68,
-      "accuracy": 0.36764705882352944,
-      "log_loss": 1.083299342487249,
-      "brier": 0.6585507592105692,
-      "ece": 0.07296502610983324,
+      "n": 70,
+      "accuracy": 0.37142857142857144,
+      "log_loss": 1.080337945978479,
+      "brier": 0.6567836848242411,
+      "ece": 0.06895684259951405,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -228768,9 +228784,9 @@
         },
         {
           "lower": 0.4,
-          "n": 34,
-          "confidence": 0.43531776820128026,
-          "accuracy": 0.3235294117647059
+          "n": 36,
+          "confidence": 0.43517114792613476,
+          "accuracy": 0.3333333333333333
         }
       ]
     },
@@ -228814,6 +228830,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-19T14:32:50.131702+00:00",
+  "updated_utc": "2026-12-19T18:44:34.280040+00:00",
   "grading_errors": []
 }
