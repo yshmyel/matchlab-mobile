@@ -229068,10 +229068,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401878738:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Sunderland",
       "away": "Crystal Palace",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 2
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878738",
+      "graded_utc": "2026-12-20T17:10:33.606449+00:00"
     },
     {
       "probabilities": {
@@ -229106,10 +229114,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "bundesliga:401884697:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884697",
+      "graded_utc": "2026-12-20T17:10:33.606449+00:00"
     },
     {
       "probabilities": {
@@ -229182,10 +229198,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874785:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Torino",
       "away": "Cagliari",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "home",
+      "actual_score": {
+        "home": 1,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874785",
+      "graded_utc": "2026-12-20T17:10:33.606449+00:00"
     },
     {
       "probabilities": {
@@ -229220,10 +229244,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401875118:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Venezia",
       "away": "Monza",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 1,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875118",
+      "graded_utc": "2026-12-20T17:10:33.606449+00:00"
     },
     {
       "probabilities": {
@@ -236356,23 +236388,23 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 71,
-      "accuracy": 0.38028169014084506,
-      "log_loss": 1.0790175700854137,
-      "brier": 0.6558898957323724,
-      "ece": 0.07681878197865148,
+      "n": 75,
+      "accuracy": 0.38666666666666666,
+      "log_loss": 1.0747324365120028,
+      "brier": 0.6527647143992799,
+      "ece": 0.05896514743024885,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 35,
-          "confidence": 0.37748650871018846,
-          "accuracy": 0.42857142857142855
+          "n": 36,
+          "confidence": 0.37782513886650637,
+          "accuracy": 0.4166666666666667
         },
         {
           "lower": 0.4,
-          "n": 36,
-          "confidence": 0.43517114792613476,
-          "accuracy": 0.3333333333333333
+          "n": 39,
+          "confidence": 0.4365151552939203,
+          "accuracy": 0.358974358974359
         }
       ]
     },
@@ -236416,6 +236448,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-20T11:59:03.483929+00:00",
+  "updated_utc": "2026-12-20T17:10:33.606449+00:00",
   "grading_errors": []
 }
