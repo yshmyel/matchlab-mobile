@@ -229344,10 +229344,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "serie_a:401874777:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Atalanta",
       "away": "Napoli",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 1,
+        "away": 2
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874777",
+      "graded_utc": "2026-12-20T20:41:52.472853+00:00"
     },
     {
       "probability": 0.5,
@@ -236404,11 +236412,11 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 77,
-      "accuracy": 0.37662337662337664,
-      "log_loss": 1.0788535894893287,
-      "brier": 0.6554081958922234,
-      "ece": 0.06805645145009913,
+      "n": 78,
+      "accuracy": 0.3717948717948718,
+      "log_loss": 1.0840383258394606,
+      "brier": 0.6585461464760046,
+      "ece": 0.07268621087581494,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -236418,9 +236426,9 @@
         },
         {
           "lower": 0.4,
-          "n": 41,
-          "confidence": 0.4351719941671186,
-          "accuracy": 0.34146341463414637
+          "n": 42,
+          "confidence": 0.43502927255970936,
+          "accuracy": 0.3333333333333333
         }
       ]
     },
@@ -236464,6 +236472,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-20T17:50:37.441711+00:00",
+  "updated_utc": "2026-12-20T20:41:52.472853+00:00",
   "grading_errors": []
 }
