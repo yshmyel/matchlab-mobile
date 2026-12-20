@@ -229160,10 +229160,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "bundesliga:401884694:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 3
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884694",
+      "graded_utc": "2026-12-20T17:50:15.452593+00:00"
     },
     {
       "probabilities": {
@@ -229290,10 +229298,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "serie_a:401875045:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Genoa",
       "away": "Udinese",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875045",
+      "graded_utc": "2026-12-20T17:50:15.452593+00:00"
     },
     {
       "probabilities": {
@@ -236388,11 +236404,11 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 75,
-      "accuracy": 0.38666666666666666,
-      "log_loss": 1.0747324365120028,
-      "brier": 0.6527647143992799,
-      "ece": 0.05896514743024885,
+      "n": 77,
+      "accuracy": 0.37662337662337664,
+      "log_loss": 1.0788535894893287,
+      "brier": 0.6554081958922234,
+      "ece": 0.06805645145009913,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -236402,9 +236418,9 @@
         },
         {
           "lower": 0.4,
-          "n": 39,
-          "confidence": 0.4365151552939203,
-          "accuracy": 0.358974358974359
+          "n": 41,
+          "confidence": 0.4351719941671186,
+          "accuracy": 0.34146341463414637
         }
       ]
     },
@@ -236448,6 +236464,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-20T17:10:33.606449+00:00",
+  "updated_utc": "2026-12-20T17:50:15.452593+00:00",
   "grading_errors": []
 }
