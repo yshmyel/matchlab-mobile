@@ -237246,10 +237246,18 @@
       "risk": "HIGH",
       "selection": "home",
       "key": "epl:401879202:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Chelsea",
       "away": "Aston Villa",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 2
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879202",
+      "graded_utc": "2026-12-21T22:45:21.791281+00:00"
     },
     {
       "probabilities": {
@@ -237284,10 +237292,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "la_liga:401882765:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Athletic Club",
       "away": "Real Betis",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882765",
+      "graded_utc": "2026-12-21T22:45:21.791281+00:00"
     },
     {
       "probability": 0.3066452379331905,
@@ -244516,23 +244532,23 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 78,
-      "accuracy": 0.3717948717948718,
-      "log_loss": 1.0840383258394606,
-      "brier": 0.6585461464760046,
-      "ece": 0.07268621087581494,
+      "n": 80,
+      "accuracy": 0.3625,
+      "log_loss": 1.0919046363166358,
+      "brier": 0.6632361783289131,
+      "ece": 0.07133523672191079,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 36,
-          "confidence": 0.37782513886650637,
-          "accuracy": 0.4166666666666667
+          "n": 37,
+          "confidence": 0.37798867425633687,
+          "accuracy": 0.40540540540540543
         },
         {
           "lower": 0.4,
-          "n": 42,
-          "confidence": 0.43502927255970936,
-          "accuracy": 0.3333333333333333
+          "n": 43,
+          "confidence": 0.4347069740752867,
+          "accuracy": 0.32558139534883723
         }
       ]
     },
@@ -244576,6 +244592,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-21T16:03:10.028230+00:00",
+  "updated_utc": "2026-12-21T22:45:21.791281+00:00",
   "grading_errors": []
 }
