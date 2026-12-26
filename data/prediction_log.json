@@ -262246,10 +262246,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401879197:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Loss",
       "home": "Everton",
       "away": "Sunderland",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "away",
+      "actual_score": {
+        "home": 0,
+        "away": 1
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879197",
+      "graded_utc": "2026-12-26T19:45:34.372568+00:00"
     },
     {
       "probability": 0.9467597847979775,
@@ -267070,11 +267078,11 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 80,
-      "accuracy": 0.3625,
-      "log_loss": 1.0919046363166358,
-      "brier": 0.6632361783289131,
-      "ece": 0.07133523672191079,
+      "n": 81,
+      "accuracy": 0.35802469135802467,
+      "log_loss": 1.095694602418229,
+      "brier": 0.6655851349395803,
+      "ece": 0.07555671805858218,
       "calibration_bins": [
         {
           "lower": 0.3,
@@ -267084,9 +267092,9 @@
         },
         {
           "lower": 0.4,
-          "n": 43,
-          "confidence": 0.4347069740752867,
-          "accuracy": 0.32558139534883723
+          "n": 44,
+          "confidence": 0.434219888868855,
+          "accuracy": 0.3181818181818182
         }
       ]
     },
@@ -267130,6 +267138,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-26T15:38:13.455600+00:00",
+  "updated_utc": "2026-12-26T19:45:34.372568+00:00",
   "grading_errors": []
 }
