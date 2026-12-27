@@ -267856,10 +267856,18 @@
       "risk": "HIGH",
       "selection": "draw",
       "key": "epl:401878735:1h:ht-poisson-shrink-v1",
-      "grade": "Pending",
+      "grade": "Win",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "placement": "UNPLACED RESEARCH"
+      "placement": "UNPLACED RESEARCH",
+      "actual": "draw",
+      "actual_score": {
+        "home": 0,
+        "away": 0
+      },
+      "result_basis": "halftime_score",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878735",
+      "graded_utc": "2026-12-27T21:07:15.097119+00:00"
     },
     {
       "probability": 0.9094784503037392,
@@ -275776,17 +275784,17 @@
   ],
   "forward_metrics": {
     "soccer": {
-      "n": 81,
-      "accuracy": 0.35802469135802467,
-      "log_loss": 1.095694602418229,
-      "brier": 0.6655851349395803,
-      "ece": 0.07555671805858218,
+      "n": 82,
+      "accuracy": 0.36585365853658536,
+      "log_loss": 1.0942958216845362,
+      "brier": 0.664618112569172,
+      "ece": 0.0822580019034968,
       "calibration_bins": [
         {
           "lower": 0.3,
-          "n": 37,
-          "confidence": 0.37798867425633687,
-          "accuracy": 0.40540540540540543
+          "n": 38,
+          "confidence": 0.3779083935300758,
+          "accuracy": 0.42105263157894735
         },
         {
           "lower": 0.4,
@@ -275836,6 +275844,6 @@
       ]
     }
   },
-  "updated_utc": "2026-12-27T16:54:09.279527+00:00",
+  "updated_utc": "2026-12-27T21:07:15.097119+00:00",
   "grading_errors": []
 }
