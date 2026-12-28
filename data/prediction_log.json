@@ -268101,8 +268101,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.3421143332211173,
@@ -268144,8 +268149,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.6578856667788827,
@@ -268187,8 +268197,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.7778874876874425,
@@ -268230,8 +268245,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 34,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.3421143332211173,
@@ -268273,8 +268293,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.6129325607116034,
@@ -268316,8 +268341,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.9267022246996931,
@@ -268359,8 +268389,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 7,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5567301550939158,
@@ -268402,8 +268437,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 29,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.693675167775738,
@@ -268445,8 +268485,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 10,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.021760608154326302,
@@ -268488,8 +268533,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -268531,8 +268581,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.0905215496962608,
@@ -268574,8 +268629,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 16,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.9467597847979775,
@@ -268617,8 +268677,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 10,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.021760608154326302,
@@ -268660,8 +268725,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.3181818181818182,
@@ -268703,8 +268773,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 1,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.7731241279204543,
@@ -268746,8 +268821,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 22,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.021760608154326302,
@@ -268789,8 +268869,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.43901764326592185,
@@ -268832,8 +268917,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.9782393918456737,
@@ -268875,8 +268965,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 13,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -268918,8 +269013,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 24,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910196",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.9467597847979775,
@@ -270509,8 +270609,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 8,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.09090909090909091,
@@ -270552,8 +270657,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.0905215496962608,
@@ -270595,8 +270705,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 6,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.11612159523299385,
@@ -270638,8 +270753,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 13,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.13237776149585118,
@@ -270681,8 +270801,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 7,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.530349570343484,
@@ -270724,8 +270849,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 3,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -270767,8 +270897,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5,
@@ -270810,8 +270945,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 13,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.7315926860816612,
@@ -270853,8 +270993,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 11,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.17725503036342632,
@@ -270896,8 +271041,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.05324021520202245,
@@ -270939,8 +271089,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.1780347607907627,
@@ -270982,8 +271137,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 16,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.18181818181818182,
@@ -271025,8 +271185,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5,
@@ -271068,8 +271233,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.9545454545454546,
@@ -271111,8 +271281,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 5,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.7272727272727273,
@@ -271154,8 +271329,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 37,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.8720068922233213,
@@ -271197,8 +271377,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 12,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.021760608154326302,
@@ -271240,8 +271425,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5,
@@ -271283,8 +271473,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 7,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.37564059082155704,
@@ -271326,8 +271521,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 25,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.22608498017269596,
@@ -271369,8 +271569,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 1,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.43901764326592185,
@@ -271412,8 +271617,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 1,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.8676222385041489,
@@ -271455,8 +271665,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 14,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.469650429656516,
@@ -271498,8 +271713,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Win",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 1,
+      "actual_value": 21,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.5609823567340781,
@@ -271541,8 +271761,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 4,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.021760608154326302,
@@ -271584,8 +271809,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 0,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.13636363636363635,
@@ -271627,8 +271857,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 2,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.07329777530030686,
@@ -271670,8 +271905,13 @@
       "league": "nba",
       "market": "nplus",
       "selection": "hit",
-      "grade": "Pending",
-      "placement": "UNPLACED RESEARCH"
+      "grade": "Loss",
+      "placement": "UNPLACED RESEARCH",
+      "actual": 0,
+      "actual_value": 10,
+      "result_basis": "player_boxscore",
+      "grade_source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+      "graded_utc": "2026-12-28T01:34:54.561921+00:00"
     },
     {
       "probability": 0.07329777530030686,
@@ -275825,45 +276065,45 @@
       ]
     },
     "nba": {
-      "n": 5164,
-      "accuracy": 0.7693648334624322,
-      "log_loss": 0.4898132945233019,
-      "brier": 0.32082714051966554,
-      "ece": 0.028141033786038733,
+      "n": 5212,
+      "accuracy": 0.7693783576362241,
+      "log_loss": 0.48943256048037254,
+      "brier": 0.3205583454864473,
+      "ece": 0.027997038116864933,
       "calibration_bins": [
         {
           "lower": 0.5,
-          "n": 1254,
-          "confidence": 0.5490602745457304,
-          "accuracy": 0.5861244019138756
+          "n": 1264,
+          "confidence": 0.5489580245277398,
+          "accuracy": 0.5854430379746836
         },
         {
           "lower": 0.6,
-          "n": 933,
-          "confidence": 0.6525346483562311,
-          "accuracy": 0.6966773847802786
+          "n": 940,
+          "confidence": 0.6525545417406214,
+          "accuracy": 0.6957446808510638
         },
         {
           "lower": 0.7,
-          "n": 755,
-          "confidence": 0.7500651149899488,
-          "accuracy": 0.7814569536423841
+          "n": 762,
+          "confidence": 0.7501160913019815,
+          "accuracy": 0.7834645669291339
         },
         {
           "lower": 0.8,
-          "n": 828,
-          "confidence": 0.845016194392445,
-          "accuracy": 0.8526570048309179
+          "n": 838,
+          "confidence": 0.8450298300716296,
+          "accuracy": 0.8520286396181385
         },
         {
           "lower": 0.9,
-          "n": 1394,
-          "confidence": 0.9466494120819006,
-          "accuracy": 0.926829268292683
+          "n": 1408,
+          "confidence": 0.9466819844293202,
+          "accuracy": 0.9268465909090909
         }
       ]
     }
   },
-  "updated_utc": "2026-12-28T01:21:58.179401+00:00",
+  "updated_utc": "2026-12-28T01:34:54.561921+00:00",
   "grading_errors": []
 }
